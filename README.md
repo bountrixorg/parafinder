@@ -1,6 +1,4 @@
 <div align="center">
-<img src="https://github.com/INTELEON404/Template/blob/main/parafinder.png" alt="Logo" width="600"/>
-<br />
 
 [![Go Version](https://img.shields.io/badge/Go-1.21%2B-00ADD8?style=flat&logo=go)](https://go.dev)
 [![Release](https://img.shields.io/badge/Release-v2.1-blue?style=flat)](https://github.com/INTELEON404/parafinder/releases/tag/ParaFinderV2.1)
